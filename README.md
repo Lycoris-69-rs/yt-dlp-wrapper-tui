@@ -255,6 +255,10 @@ src/
 ## Notes
 This project was built with the assistance of AI coding assistants. The architecture, feature set, and final integration were designed and reviewed by the author.
 
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
 ## Prewiev
 
 ![preview](preview.png)
